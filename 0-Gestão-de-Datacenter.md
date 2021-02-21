@@ -6,6 +6,8 @@
 [Treinamento Infraestrutura de Data Center para todos os tamanhos de negócio](https://www.youtube.com/watch?v=3xut38ittO0) <br>
 [8 passos para a Alta Disponibilidade em TI](https://www.youtube.com/watch?v=Rcp-Pj_oxyg&list=PLXps1KDaJ_-uRdFe1abhh990lPK6kHgBg) <br>
 
+Relacionado com [Gestão de Energia](https://github.com/Wanderson304/GSTI-Gestao-de-Energia/wiki)
+
 **Treinamentos**
 
 
