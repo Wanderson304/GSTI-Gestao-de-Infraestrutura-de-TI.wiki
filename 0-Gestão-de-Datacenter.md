@@ -15,11 +15,22 @@ Relacionado com [Gestão de Energia](https://github.com/Wanderson304/GSTI-Gestao
 
 **Treinamentos**
 
-
-**Outros**
+**Designer e Arquitetura**
 
 [Tecnologias e arquitetura de Datacenter](https://sites.google.com/site/alunopragmatico/conhecimentos-gerais-de-ti-desenvolvimento-e-infraestrutura/tecnologias-e-arquitetura-de-datacenter)  - OK<br>
 [Infraestrutura de Data Centers](https://www.devmedia.com.br/infraestrutura-de-data-centers/25679) <br>
 [Design e arquitetura modernos de data center](https://serverlift.com/pt/blog/modern-data-center-design-and-architecture/) <br>
 [Como escolher a melhor INFRAESTRUTURA DE DATA CENTERS: sala cofre? Sala segura? Alvenaria convencional ou solução modular?](https://zeittec.com.br/infraestrutura-de-data-centers/) <br>
 
+**Migração**
+
+[Como fazer a migração do data center para nuvem?](https://getti.net.br/2018/07/11/como-fazer-a-migracao-do-data-center-para-nuvem/) <br>
+[Passo a passo para fazer uma migração para a nuvem](https://www.eveo.com.br/blog/migracao-nuvem/) <br>
+[https://www.eveo.com.br/blog/migracao-nuvem/](https://www.eveo.com.br/blog/migracao-nuvem/) <br>
+[Proposta de Modelo de Migração de Sistemas de Ambiente
+Tradicional para Nuvem Privada para o Polo de Tecnologia
+da Informação do Exército Brasileiro](https://repositorio.unb.br/bitstream/10482/18758/1/2015_NathanielSimchMorais.pdf) <br>
+[Como fazer a migração de data center físico para a nuvem?](https://blog.ethti.com.br/como-fazer-a-migracao-de-data-center-fisico-para-a-nuvem/) <br>
+[Sapore migra 100% de seu Datacenter para nuvem Microsoft com apoio da SoftwareONE](https://www.softwareone.com/pt-br/casestudies/2020/11/23/sapore-migra-para-azure) <br>
+[]() <br>
+[]() <br>
