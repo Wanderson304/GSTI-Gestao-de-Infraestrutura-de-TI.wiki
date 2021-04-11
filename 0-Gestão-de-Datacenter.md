@@ -9,6 +9,7 @@
 [Gestão de data centers com sistemas DCIM e IoT](https://www.youtube.com/watch?v=ZJLLUQZLupI) <br>
 [Climatização para data centers: controle de fluxo de ar](https://www.youtube.com/watch?v=TxyuPDlvQug) <br>
 [Sistemas de monitoramento de temperatura em painéis elétricos](https://www.youtube.com/watch?v=4YFl2tWpk8w) <br>
+[Estudo de caso em Gerenciamento de Projetos - Construção de um data center](https://www.youtube.com/watch?v=cSAo_I65jxI) <br>
 
 Relacionado com [Gestão de Energia](https://github.com/Wanderson304/GSTI-Gestao-de-Energia/wiki)
 
