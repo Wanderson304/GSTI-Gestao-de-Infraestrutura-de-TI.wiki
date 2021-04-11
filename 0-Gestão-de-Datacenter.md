@@ -17,7 +17,7 @@ Relacionado com [Gestão de Energia](https://github.com/Wanderson304/GSTI-Gestao
 
 **Outros**
 
-[Tecnologias e arquitetura de Datacenter](https://sites.google.com/site/alunopragmatico/conhecimentos-gerais-de-ti-desenvolvimento-e-infraestrutura/tecnologias-e-arquitetura-de-datacenter) <br>
+[Tecnologias e arquitetura de Datacenter](https://sites.google.com/site/alunopragmatico/conhecimentos-gerais-de-ti-desenvolvimento-e-infraestrutura/tecnologias-e-arquitetura-de-datacenter)  - OK<br>
 [Infraestrutura de Data Centers](https://www.devmedia.com.br/infraestrutura-de-data-centers/25679) <br>
 [Design e arquitetura modernos de data center](https://serverlift.com/pt/blog/modern-data-center-design-and-architecture/) <br>
 [Como escolher a melhor INFRAESTRUTURA DE DATA CENTERS: sala cofre? Sala segura? Alvenaria convencional ou solução modular?](https://zeittec.com.br/infraestrutura-de-data-centers/) <br>
