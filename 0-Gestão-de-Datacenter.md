@@ -3,6 +3,7 @@
 **Formação**
 
 [Curso Data Center - Metropole Digital](https://materialpublic.imd.ufrn.br/curso/disciplina/4/67) - [[ TOP ]]<br>
+[Curso Data Center - Portal Curso](https://portalcurso.com.br/curso-de-data-center?gclid=EAIaIQobChMI9_yh0tCO_gIVEDSRCh2ZvwMpEAAYAyAAEgKhMvD_BwE) <br> 
 [Infraestrutura dos Data Centers e ambientes de missão crítica](https://www.youtube.com/watch?v=I1PMFf9X0Uo) <br>
 [Treinamento Infraestrutura de Data Center para todos os tamanhos de negócio](https://www.youtube.com/watch?v=3xut38ittO0) <br>
 [8 passos para a Alta Disponibilidade em TI](https://www.youtube.com/watch?v=Rcp-Pj_oxyg&list=PLXps1KDaJ_-uRdFe1abhh990lPK6kHgBg) <br>
