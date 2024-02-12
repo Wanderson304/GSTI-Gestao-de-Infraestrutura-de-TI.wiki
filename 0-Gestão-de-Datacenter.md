@@ -3,6 +3,9 @@
 **Formação**
 
 [Curso Data Center - Metropole Digital](https://materialpublic.imd.ufrn.br/curso/disciplina/4/67) - [[ TOP ]]<br>
+[[GUIA] Como fazer uma Gestão de Datacenter - Parte 1](https://bugbusters.com.br/2018/09/06/guia-gestao-de-datacenter-parte-1/) <br>
+[[GUIA] Como fazer uma Gestão de Datacenter - Parte 2](https://bugbusters.com.br/2018/09/17/guia-gestao-de-datacenter-parte-2/) <br>
+
 [Curso Data Center - Portal Curso](https://portalcurso.com.br/curso-de-data-center?gclid=EAIaIQobChMI9_yh0tCO_gIVEDSRCh2ZvwMpEAAYAyAAEgKhMvD_BwE) <br> 
 [Infraestrutura dos Data Centers e ambientes de missão crítica](https://www.youtube.com/watch?v=I1PMFf9X0Uo) <br>
 [Treinamento Infraestrutura de Data Center para todos os tamanhos de negócio](https://www.youtube.com/watch?v=3xut38ittO0) <br>
