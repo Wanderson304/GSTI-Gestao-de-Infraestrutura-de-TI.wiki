@@ -38,5 +38,9 @@ Tradicional para Nuvem Privada para o Polo de Tecnologia
 da Informação do Exército Brasileiro](https://repositorio.unb.br/bitstream/10482/18758/1/2015_NathanielSimchMorais.pdf) <br>
 [Como fazer a migração de data center físico para a nuvem?](https://blog.ethti.com.br/como-fazer-a-migracao-de-data-center-fisico-para-a-nuvem/) <br>
 [Sapore migra 100% de seu Datacenter para nuvem Microsoft com apoio da SoftwareONE](https://www.softwareone.com/pt-br/casestudies/2020/11/23/sapore-migra-para-azure) <br>
-[]() <br>
-[]() <br>
+
+**Outros**
+
+[CheckList da Infra de TI 2021](https://bugbusters.com.br/2020/01/07/checklist-da-infra-de-ti-2020/) <br>
+[A melhor ferramenta de monitoramento de servidores](https://bugbusters.com.br/2018/08/30/monitoramento-de-servidores/) <br>
+[O que é Servidor em Cluster e quais são os 5 mais usados?](https://bugbusters.com.br/2018/05/22/servidor-em-cluster/) <br>
